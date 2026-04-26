@@ -1,0 +1,84 @@
+/*1.Global colors*/
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /*Tipografia legible*/
+    line-height: 1.6;
+    color: #333;
+    background-color: aqua;/*fondo general*/
+    margin: 0;/* elimina espacios externos por defecto*/
+    padding: 0;/*elimina espacios internos...*/
+}
+
+/*2.Top menu and navegation*/
+header {
+    background-color: black;/*color para diferenciar seccion*/
+    color: white;
+    padding: 20px;/*espacio interno*/
+    text-align: center;
+}
+
+nav ul {
+    display: flex; /*use de display para organizar el menu*/
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 15px; /*separacion entre enlaces*/
+}
+
+nav a {
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;/* para que el cambio de color sea sueave*/
+}
+
+/*3.Hover en los enlacer*/
+nav a:hover {
+    color: #e74c3c;/*cambio de color al pasar el mouse*/
+}
+
+/*4.secciones, modelo de caja y diferenciacion*/
+section {
+    background-color: white;
+    margin: 20px auto; /*centra las secciones y les da aire*/
+    padding: 25px;
+    max-width: 800px;
+    border-radius: 8px; /*bordes redondeados*/
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /*sombra para resaltar la seccion*/
+}
+
+/* 5.imagenes(estilos opcionales)*/
+img {
+    max-width: 100px;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+    border-radius: 15px; /*borde redondeado solicitado*/
+    box-shadow: 5px 5px 15px rgba(0.0,0,0.3);/*Sombra solicitada*/
+}
+
+/*6.formulario basico*/
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, button{
+    margin: 10px 0;/*Espacio entre elementos del formulario*/
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #007BFF;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover {
+    background-color: #0056b3;
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html><!-- esta declaracion le dice al navegador la version de HTML en este caso la mas moderna`` -->
+
+<html lang="es">
+    <head><!-- contiene informacion que no se ve directamente en la pagina pero que es necesaria para que funcione bien -->
+        <meta charset="UTF-8">     
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--viewport le dice al navegador que no se vea minusculo en el celular  -->
+        <title>Pet Market</title>
+        <link rel="stylesheet" href="styless.css"><!--I the label link to sent this part of the code to my file CSS and then can work together  -->
+    </head>
+
+    <body>
+        <header> <!--define la parte principal de arriba de la pagina como el titulo, algun logo y el menu de navegacion  -->  
+         <h1>Hernando Daes</h1>
+         <nav><!--indica que el contenido es un bloque de navegacion, ayuda a saber donde estan los enlaces principales  --> 
+            <ul><!-- crea una lista sin orden --> 
+                <li><a href="index.html">Start</a></li><!-- li, es para organizar cada elemento dentro de una lista individual -->
+                <li><a href="mascotas.html">Pet</a></li><!-- a, es para definir un hipervinculo y href indica a donde debe ir el usuario cuando hace clic --> 
+            </ul>
+         </nav>
+        </header>
+
+        <main><!-- define el contenido unico y principal de la pagina/documento -->  
+            <section id="about-me"> <!-- section, sirve para agrupar contenido relacionado tematicamente, en mi caso separa"sobre mi", "proyectos", "contacto -->  
+                <h2>About me</h2>
+                <p>I'm from Barranquilla and I like play videogames</p>
+            </section>
+
+            <section id="proyects"><!-- el id, sirve como un ancla cuando se busque el enlace el navegador valla al elemento de id contacto y se desplace hasta el -->  
+                <h2>Proyects</h2>
+                <ul>
+                    <li><a href="#>Inventory system</a></li>
+                    <li><a href="#">Data analist</a></li>
+                    <li><a href="#">Pet Market website</a></li>
+                </ul>
+            </section>
+
+            <section id="contact">
+                <h2>Contact</h2>
+                <form><!-- define un formulario para recoger datos del usuario -->  
+                    <label for="name">Name:</label><!-- label, es la etiqueta de texto en el campo del formulario -->  
+                    <input type="text" id="name" placeholder="Your name">
+
+                    <label for="mensaje">Mensaje:</label>
+                    <input type="text" id="message" placeholder="Please write here..."><!--input, es el campo donde el usuario escribe  -->  
+
+                    <button type="submit">Send</button><!-- button, crea un boton y al ser type=submit, su funcion es enviar datos al formulario -->  
+                </form>
+            </section>
+        </main>
+
+    </body>
+</html>
